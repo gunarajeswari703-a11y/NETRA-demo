@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">
+        🎓 KL University
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#clubs">Clubs</a>
+        <a href="#services">Services</a>
+    </nav>
+
+    <button id="themeToggle" aria-label="Switch to dark mode">
+        🌙 Dark Mode
+    </button>
+</header>
+
+<main class="container" id="home">
+
+    <section class="welcome">
+        <h1>Smart Campus Dashboard</h1>
+        <p>Welcome! Explore everything happening on campus.</p>
+    </section>
+
+    <section class="dashboard-grid">
+
+        <article class="card" id="events">
+            <div class="card-icon">📅</div>
+            <h2>Campus Events</h2>
+            <p>Discover upcoming university events and workshops.</p>
+            <span class="status">3 Upcoming Events</span>
+            <a href="#events">Explore Events →</a>
+        </article>
+
+        <article class="card" id="clubs">
+            <div class="card-icon">🎭</div>
+            <h2>Student Clubs</h2>
+            <p>Join technical, cultural and creative student clubs.</p>
+            <span class="status">12 Active Clubs</span>
+            <a href="#clubs">Explore Clubs →</a>
+        </article>
+
+        <article class="card" id="announcements">
+            <div class="card-icon">📢</div>
+            <h2>Announcements</h2>
+            <p>Stay updated with important campus announcements.</p>
+            <span class="status">Latest Updates</span>
+            <a href="https://lms.kluniversity.in/mod/forum/view.php?id=143720"
+               target="_blank" rel="noopener noreferrer">
+                View Announcements →
+            </a>
+        </article>
+
+        <article class="card" id="services">
+            <div class="card-icon">🏫</div>
+            <h2>Campus Services</h2>
+            <p>Access library, transport and other campus facilities.</p>
+            <span class="status">Services Available</span>
+            <a href="#services">Explore Services →</a>
+        </article>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 KL University | Smart Campus Dashboard</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
